@@ -250,3 +250,6 @@ main>section,main>.marquee{position:relative;z-index:1}
 /* Mantém os preços destacados alinhados acima dos botões. */
 .course-body .ebook-price{margin-top:auto;padding-top:8px}
 .course-body .ebook-price + .btn{margin-top:0}
+
+/* Exibe a capa completa do Hipertrofia Feminina 2.0. */
+#hipertrofia-feminina-2-0>img{object-fit:contain;object-position:center;background:#090909}
