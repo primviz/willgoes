@@ -53,3 +53,7 @@ V3.1: capas dos cursos ajustadas para ocupar a largura sem moldura interna e set
 ## V3.5.2
 - Capa oficial enviada aplicada ao Hipertrofia Feminina 2.0, exibida por inteiro.
 - Preços destacados, descrições, checkout e mensuração dos cliques preservados.
+
+
+## V3.5.3
+- Capa do Hipertrofia Feminina 2.0 preenche a largura e a altura do card com recorte proporcional, sem faixas laterais. Alinhamento superior preserva o título.

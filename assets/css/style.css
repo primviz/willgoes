@@ -251,5 +251,5 @@ main>section,main>.marquee{position:relative;z-index:1}
 .course-body .ebook-price{margin-top:auto;padding-top:8px}
 .course-body .ebook-price + .btn{margin-top:0}
 
-/* Exibe a capa completa do Hipertrofia Feminina 2.0. */
-#hipertrofia-feminina-2-0>img{object-fit:contain;object-position:center;background:#090909}
+/* Preenche o card com a capa, sem faixas laterais ou distorção. */
+#hipertrofia-feminina-2-0>img{object-fit:cover;object-position:center top;background:transparent}
