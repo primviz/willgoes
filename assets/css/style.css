@@ -246,3 +246,7 @@ main>section,main>.marquee{position:relative;z-index:1}
 @media(max-width:1020px){.ebook-cover{height:440px}}
 @media(max-width:760px){.ebook-cover{height:clamp(390px,112vw,470px)}.ebook-cover>strong{font-size:2rem}}
 @media(max-width:430px){.ebook-cover{height:clamp(360px,118vw,445px)}}
+
+/* Mantém os preços destacados alinhados acima dos botões. */
+.course-body .ebook-price{margin-top:auto;padding-top:8px}
+.course-body .ebook-price + .btn{margin-top:0}

@@ -43,3 +43,8 @@ V3.1: capas dos cursos ajustadas para ocupar a largura sem moldura interna e set
 - Produtos anteriores, links, formulário e rastreamento click_checkout preservados.
 
 - Mensuração do novo botão: evento GA4 `click_checkout`, `event_category: infoproduto`, `product_name: Hipertrofia Feminina 2.0`, usando o listener existente. Validação no painel GA4 exige publicação e clique no domínio.
+
+
+## V3.5.1
+- Preços de Quadríceps Roubando a Cena (R$ 24,99), Glúteos Turbinados (R$ 24,99) e Hipertrofia Feminina (R$ 39,90) separados das descrições e destacados no mesmo estilo do Hipertrofia Feminina 2.0.
+- Emagreça Treinando em Semanas: R$ 24,99, confirmado pelo cliente, também em destaque.
