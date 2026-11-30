@@ -230,3 +230,19 @@ main>section,main>.marquee{position:relative;z-index:1}
   .course-scroll-prev{left:1px;right:auto}
   .course-scroll-next{right:3px;left:auto}
 }
+
+/* E-book Hipertrofia Feminina: capa tipográfica e descrição completa. */
+.ebook-cover{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;box-sizing:border-box;min-height:360px;height:clamp(360px,30vw,470px);padding:30px 24px;overflow:hidden;background:radial-gradient(ellipse at 95% 0,rgba(255,114,0,.3),transparent 65%),linear-gradient(145deg,#1b1b1b,#080808);border-bottom:1px solid rgba(255,114,0,.24)}
+.ebook-cover-label{display:inline-block;color:#ff8b2e;font-size:.75rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.ebook-cover>strong{position:relative;color:#fff;font-size:clamp(1.45rem,2vw,2.1rem);font-weight:900;line-height:1.15;letter-spacing:-.025em;overflow-wrap:anywhere}
+.ebook-cover>strong em{color:var(--orange);font-style:normal}
+.ebook-cover-topics{color:#bbb;font-size:.74rem;line-height:1.8}
+.ebook-cover>img{width:110px;height:65px;object-fit:contain;object-position:left center;margin-top:auto}
+.course-description{margin:0 0 18px;color:#bbb;font-size:.85rem;line-height:1.6}
+.course-description summary{cursor:pointer;color:#ff8b2e;font-weight:700;padding:8px 0;min-height:40px}
+.course-description[open] summary{margin-bottom:10px}
+.course-description p{margin:0 0 14px}
+.course-body .ebook-price{font-size:1.6rem;line-height:1.2;font-weight:900;color:#fff;margin:0 0 20px}
+@media(max-width:1020px){.ebook-cover{height:440px}}
+@media(max-width:760px){.ebook-cover{height:clamp(390px,112vw,470px)}.ebook-cover>strong{font-size:2rem}}
+@media(max-width:430px){.ebook-cover{height:clamp(360px,118vw,445px)}}

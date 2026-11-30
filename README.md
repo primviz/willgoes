@@ -34,3 +34,12 @@ V3.1: capas dos cursos ajustadas para ocupar a largura sem moldura interna e set
 
 ## V3.4
 - Removido o primeiro parágrafo da apresentação principal conforme solicitado.
+
+
+## V3.5
+- Adicionado Hipertrofia Feminina 2.0 como quinto infoproduto, por R$ 29,99, com checkout https://chk.eduzz.com/6W4GP8EN0Z.
+- Descrição completa disponível no próprio card por meio de “Saiba mais”.
+- Capa tipográfica com a identidade do site, sem reutilizar a capa do produto anterior.
+- Produtos anteriores, links, formulário e rastreamento click_checkout preservados.
+
+- Mensuração do novo botão: evento GA4 `click_checkout`, `event_category: infoproduto`, `product_name: Hipertrofia Feminina 2.0`, usando o listener existente. Validação no painel GA4 exige publicação e clique no domínio.
